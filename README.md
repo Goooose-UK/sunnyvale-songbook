@@ -1,2 +1,11 @@
-# sunnyvale-songbook
-A cheerful-looking original 2D browser adventure with a hidden, unsettling story.
+# Sunnyvale
+
+A polished-looking, original single-page browser adventure.
+
+Open `index.html` directly or use GitHub Pages.
+
+## Controls
+
+- Move: Arrow keys or WASD
+- Action: Space
+- Maze: Left/Right turn, Up move forward
